@@ -29,7 +29,8 @@ Reference
 ---------
 I. L. Althoriq, A. S. D. Kurniasari, S. D. Ristianto, H. H. Nuha, S. Sutiyo,
 and F. Dawani, "Street Vendor Optimization Algorithm (SVOA) for Weighted Sum
-Rate Maximization in Multi-Carrier NOMA Systems," 2026.
+Rate Maximization in Multi-Carrier NOMA Systems," in Proc. 2026 IEEE Int. Conf.
+Communication, Networks and Satellite (COMNETSAT), 2026.
 """
 
 from __future__ import annotations
