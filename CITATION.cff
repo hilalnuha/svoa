@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "SVOA: Street Vendor Optimization Algorithm"
+type: software
+repository-code: "https://github.com/hilalnuha/svoa"
+license: MIT
+authors:
+  - family-names: Althoriq
+    given-names: Ihsan Luthfi
+  - family-names: Kurniasari
+    given-names: Andi Shafira Dyah
+  - family-names: Ristianto
+    given-names: Suma Danu
+  - family-names: Nuha
+    given-names: Hilal Hudan
+    orcid: "https://orcid.org/0000-0002-3018-6788"
+  - family-names: Sutiyo
+    given-names: Sutiyo
+  - family-names: Dawani
+    given-names: Febri
+preferred-citation:
+  type: conference-paper
+  title: "Street Vendor Optimization Algorithm (SVOA) for Weighted Sum Rate Maximization in Multi-Carrier NOMA Systems"
+  year: 2026
+  authors:
+    - family-names: Althoriq
+      given-names: Ihsan Luthfi
+    - family-names: Kurniasari
+      given-names: Andi Shafira Dyah
+    - family-names: Ristianto
+      given-names: Suma Danu
+    - family-names: Nuha
+      given-names: Hilal Hudan
+    - family-names: Sutiyo
+      given-names: Sutiyo
+    - family-names: Dawani
+      given-names: Febri
