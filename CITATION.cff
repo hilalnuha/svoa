@@ -21,6 +21,9 @@ authors:
 preferred-citation:
   type: conference-paper
   title: "Street Vendor Optimization Algorithm (SVOA) for Weighted Sum Rate Maximization in Multi-Carrier NOMA Systems"
+  collection-title: "Proc. 2026 IEEE International Conference on Communication, Networks and Satellite (COMNETSAT)"
+  publisher:
+    name: IEEE
   year: 2026
   authors:
     - family-names: Althoriq
