@@ -13,7 +13,8 @@ This repository contains the reference implementation and the experiments of the
 
 > I. L. Althoriq, A. S. D. Kurniasari, S. D. Ristianto, H. H. Nuha, S. Sutiyo, and F. Dawani,
 > "Street Vendor Optimization Algorithm (SVOA) for Weighted Sum Rate Maximization in
-> Multi-Carrier NOMA Systems," 2026.
+> Multi-Carrier NOMA Systems," in *Proc. 2026 IEEE International Conference on Communication,
+> Networks and Satellite (COMNETSAT)*, 2026.
 
 ## Movement rule
 
@@ -113,7 +114,10 @@ If you use this code, please cite the paper:
   author    = {Althoriq, Ihsan Luthfi and Kurniasari, Andi Shafira Dyah and
                Ristianto, Suma Danu and Nuha, Hilal Hudan and Sutiyo, Sutiyo and
                Dawani, Febri},
+  booktitle = {Proc. 2026 IEEE International Conference on Communication, Networks
+               and Satellite (COMNETSAT)},
   year      = {2026},
+  publisher = {IEEE},
   note      = {Code: \url{https://github.com/hilalnuha/svoa}}
 }
 ```
